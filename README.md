@@ -38,3 +38,19 @@ My work involves Monte Carlo event simulation, matrix-element information, and m
 - Graph Neural Networks for Particle Physics
 - VBF Higgs Event Simulation and Analysis
 - Machine Learning Applications in Effective Field Theory
+
+
+---
+
+### Academic Profiles
+
+- [IUT–CERN Research Profile](https://isfahan.web.cern.ch/people/Azime.Ghasemi.html)
+- [Research News & Activities](https://isfahan.web.cern.ch/news/Azime.Ghasemi.html)
+
+---
+
+### Contact
+
+- **Email:** [azime.ghasemi@cern.ch](mailto:azime.ghasemi@cern.ch)
+- **GitHub:** [github.com/azimeghasemi](https://github.com/azimeghasemi)
+
